@@ -1,0 +1,11 @@
+[Unit]
+Description=Restic backup for monitoring server
+After=network-online.target mnt-apacer_backup.mount
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+User=root
+Group=root
+ExecStart=/usr/local/bin/monitor-restic-backup.sh
+

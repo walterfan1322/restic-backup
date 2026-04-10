@@ -1,0 +1,8 @@
+/home/$USER/.cache
+/home/$USER/.npm
+/home/$USER/.antigravity
+/home/$USER/.claude
+/home/$USER/.gemini
+/home/$USER/.mozilla
+/var/lib/prometheus/queries.active
+/var/lib/grafana/png

@@ -1,0 +1,11 @@
+[Unit]
+Description=Daily restic backup for monitoring server
+
+[Timer]
+OnCalendar=03:30
+Persistent=true
+Unit=restic-monitor-backup.service
+
+[Install]
+WantedBy=timers.target
+
